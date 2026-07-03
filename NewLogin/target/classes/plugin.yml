@@ -1,0 +1,17 @@
+name: NewLogin
+version: '1.0'
+
+main: me.naiffie.newlogin.NewLogin
+api-version: '26.2'
+load: POSTWORLD
+
+author: naiffie
+
+commands:
+  newlogin:
+    description: Commandes NewLogin
+    usage: /newlogin admin [page]
+permissions:
+  newlogin.admin:
+    description: Accès au panneau d'administration des comptes
+    default: op

@@ -1,0 +1,37 @@
+# Time (in seconds) during which a player remains authenticated after
+# a disconnection. If they reconnect before this delay ends, they will
+# not need to re-enter their password.
+# Set to 0 to disable (login required on every connection).
+session-timeout-seconds: 30
+
+# Language used by the plugin. Must match a file present in the lang/
+# folder (e.g. fr, en). If the file does not exist, the plugin will
+# automatically fall back to 'en'.
+#
+# Available languages:
+# fr (French), en (English), es (Spanish), de (German), ru (Russian),
+# pt_BR (Portuguese - Brazil), it (Italian), pl (Polish), nl (Dutch),
+# ja (Japanese), ar (Arabic)
+language: en
+
+# Premium account detection system (Mojang API check)
+#
+# When enabled, the plugin checks whether the player's username
+# corresponds to a valid Minecraft Premium (Mojang) account.
+#
+# If a premium account is detected:
+# - The player can be automatically authenticated (skip login if configured)
+# - The player's official Mojang skin can be applied
+# - The account is marked as "premium" for the current session
+#
+# ⚠ Important:
+# This does NOT verify account ownership.
+# In offline-mode servers, any player can still join using any username,
+# including premium ones. This feature only detects if a premium account
+# exists with that username.
+#
+# Security note:
+# Do NOT rely on this feature as an authentication method.
+# The password system remains the only real security layer.
+premium-check:
+  enabled: false

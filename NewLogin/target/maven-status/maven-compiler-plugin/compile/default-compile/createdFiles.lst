@@ -1,0 +1,17 @@
+me\naiffie\newlogin\PlayerDataStore.class
+me\naiffie\newlogin\LoginDialog.class
+me\naiffie\newlogin\NewLoginCommand.class
+me\naiffie\newlogin\PremiumUtil$PremiumProfile.class
+me\naiffie\newlogin\AdminAccountsGui.class
+me\naiffie\newlogin\RegisterDialog.class
+me\naiffie\newlogin\NewLogin.class
+me\naiffie\newlogin\AuthManager.class
+me\naiffie\newlogin\PremiumSkinListener.class
+me\naiffie\newlogin\PremiumUtil.class
+me\naiffie\newlogin\AdminGuiHolder.class
+me\naiffie\newlogin\AuthListener.class
+me\naiffie\newlogin\PremiumRegistry.class
+me\naiffie\newlogin\PasswordUtil.class
+me\naiffie\newlogin\RegisterListener.class
+me\naiffie\newlogin\AdminGuiListener.class
+me\naiffie\newlogin\LangManager.class
